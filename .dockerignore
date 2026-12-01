@@ -1,0 +1,8 @@
+.env*
+.private*
+.git
+records.json
+*.zip
+*.pem
+*.key
+node_modules
